@@ -1,0 +1,17 @@
+node_modules/
+.env
+.upload/
+uploads/
+.DS_Store
+
+# Gradle 빌드 관련 제외
+.gradle/
+.gradle-user-home/
+build/
+
+# IntelliJ IDEA 에디터 설정 제외
+.idea/
+*.iml
+
+# OS 관련 파일 제외
+.DS_Store
